@@ -1163,13 +1163,13 @@
     "bfl/flux-3-image.4k": 0.607,
     "bfl/flux-3-image.768sq": 0.041,
     "bfl/flux-3-video.draft": 0.06,
-    "bfl/flux-3-video.fhd": 0.29,
-    "bfl/flux-3-video.hd": 0.17,
-    "bfl/flux-3-video.qhd": 0.4,
-    "bfl/flux-3-video.uhd": 0.8,
+    "bfl/flux-3-video.fhd": 0.24,
+    "bfl/flux-3-video.hd": 0.15,
+    "bfl/flux-3-video.qhd": 0.28,
+    "bfl/flux-3-video.uhd": 0.41,
     "bfl/flux-kontext-max.image": 0.08,
-    "bfl/flux-video-upscale.creative": 0.1,
-    "bfl/flux-video-upscale.precise": 0.07,
+    "bfl/flux-video-upscale.creative": 0.05,
+    "bfl/flux-video-upscale.precise": 0.035,
     "byteplus/seedance-1.0-pro.tokens": 2.5,
     "byteplus/seedance-2.0-fast.720p": 5.6,
     "byteplus/seedance-2.0-fast.720p-video": 3.3,
@@ -1324,6 +1324,6 @@
     "xai/grok-imagine-video-1.5.input-image": 0.01
   },
   "source": "Official pricing pages of each provider",
-  "updatedAt": "2026-10-07T15:04:21Z",
-  "version": "2026-10-07"
+  "updatedAt": "2026-10-27T08:47:04Z",
+  "version": "2026-10-27"
 }
