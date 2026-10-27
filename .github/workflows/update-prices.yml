@@ -32,6 +32,7 @@ jobs:
         run: python3 scripts/fetch_sources.py
 
       - name: Check prices against the providers' official pricing pages
+        id: claude
         uses: anthropics/claude-code-action@v1
         with:
           anthropic_api_key: ${{ secrets.ANTHROPIC_API_KEY }}
@@ -79,6 +80,14 @@ jobs:
                if nothing changed, then each unverified provider or rate and why.
 
             Edit only prices.json, check-result.json and update-summary.md.
+
+      # The action hides Claude's output, including why a run failed (an expired token, a usage
+      # limit). Print just that message, not the whole transcript.
+      - name: Show why the price check failed
+        if: failure() && steps.claude.outputs.execution_file != ''
+        env:
+          EXECUTION_FILE: ${{ steps.claude.outputs.execution_file }}
+        run: jq -r '(if type == "array" then .[] else . end) | select(.type == "result") | .result // .errors // empty' "$EXECUTION_FILE"
 
       - name: Set the check date
         run: python3 scripts/stamp.py
