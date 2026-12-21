@@ -1204,10 +1204,10 @@
     "fal/topaz-bloom.2mp": 0.08,
     "fal/topaz-generative.4mp": 0.08,
     "fal/topaz-generative.wonder": 0.08,
-    "fal/topaz-interpolate.1080p": 0.03,
+    "fal/topaz-interpolate.1080p": 0.02,
     "fal/topaz-interpolate.4k": 0.06,
-    "fal/topaz-interpolate.aion-1080p": 0.05,
-    "fal/topaz-interpolate.aion-4k": 0.17,
+    "fal/topaz-interpolate.aion-1080p": 0.04,
+    "fal/topaz-interpolate.aion-4k": 0.15,
     "fal/topaz-precision.24mp": 0.08,
     "fal/topaz-starlight.1080p": 0.12,
     "fal/topaz-starlight.4k": 0.26,
@@ -1215,7 +1215,7 @@
     "fal/topaz-starlight.fast-1080p": 0.06,
     "fal/topaz-starlight.fast-4k": 0.13,
     "fal/topaz-video-precision.1080p": 0.8,
-    "fal/topaz-video-precision.4k": 3.1,
+    "fal/topaz-video-precision.4k": 2.9,
     "fal/topaz-video-precision.720p": 0.4,
     "google/gemini-omni-flash.input": 1.5,
     "google/gemini-omni-flash.text-output": 9,
@@ -1324,6 +1324,6 @@
     "xai/grok-imagine-video-1.5.input-image": 0.01
   },
   "source": "Official pricing pages of each provider",
-  "updatedAt": "2026-11-30T17:34:30Z",
-  "version": "2026-11-30"
+  "updatedAt": "2026-12-21T13:40:48Z",
+  "version": "2026-12-21"
 }
